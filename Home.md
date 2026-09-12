@@ -4,6 +4,6 @@ This table tracks the status of my module notes, including completed works, thos
 
 Module Code | Module Name | Status
 -- | -- | --
-PHYS0032 | Quantum Mechanics (year-3) | In Progress
-PHYS0040 | Particle and Nuclear Physics | Completed
-PHYS0069 | Advanced Quantum Mechanics | Completed
+PHAS0032 | Quantum Mechanics (year-3) | In Progress
+PHAS0040 | Particle and Nuclear Physics | Completed
+PHAS0069 | Advanced Quantum Mechanics | Completed
