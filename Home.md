@@ -6,4 +6,4 @@ Module Code | Module Name | Status
 -- | -- | --
 PHYS0032 | Quantum Mechanics (year-3) | In Progress
 PHYS0040 | Particle and Nuclear Physics | Completed
-PHYS0069 | Advanced Quantum Mechanics | In Progress
+PHYS0069 | Advanced Quantum Mechanics | Completed
